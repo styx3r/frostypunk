@@ -1,0 +1,35 @@
+menu "Frostypunk Configuration"
+
+  config ESP_WIFI_SSID
+    string "WiFi SSID"
+    help
+      SSID of the WiFi which should be used
+
+  config ESP_WIFI_PASSWORD
+    string "WiFi Password"
+    help
+      Password which shall be used for the WiFi
+
+  config ESP_MAXIMUM_RETRY
+    int "Maximum Retry"
+    default 10
+    help
+      Maximum retry count for the WiFi connection attempts
+
+  config BROKER_URL
+    string "Broker URL"
+    default "mqtt://raspberrypi.lan:1883"
+      help
+          URL of the broker to connect to
+
+  config MQTT_USERNAME
+    string "Mqtt username"
+    help
+      Username for the mqtt broker
+
+  config MQTT_PASSWORD
+    string "Mqtt password"
+    help
+      Password for the mqtt broker
+
+endmenu
