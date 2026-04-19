@@ -1,3 +1,3 @@
 # FrostyPunk
 
-MQTT based GPIO switch
+NOTE: This repository has been moved to https://codeberg.org/styxer/frostypunk
